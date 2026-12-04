@@ -62,22 +62,4 @@
       sections.forEach((section) => sectionObserver.observe(section));
     }
   }
-
-  // Hide the connector after the last node on each wrapped row of a "Built with" flow.
-  const flows = [...document.querySelectorAll(".cover-flow")];
-  const markRowEnds = () => {
-    flows.forEach((flow) => {
-      const nodes = [...flow.children];
-      nodes.forEach((node, i) => {
-        const next = nodes[i + 1];
-        node.classList.remove("eol");
-        if (next && next.offsetTop > node.offsetTop) node.classList.add("eol");
-      });
-    });
-  };
-  if (flows.length) {
-    markRowEnds();
-    window.addEventListener("resize", markRowEnds);
-    if (document.fonts) document.fonts.ready.then(markRowEnds);
-  }
 }
