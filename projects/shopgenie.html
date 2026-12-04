@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Case study: ShopGenie-E, a multi-agent shopping decision-support application with live retrieval and explainable ranking.">
-  <meta name="theme-color" content="#0b0f17">
+  <meta name="theme-color" content="#0a0a0c">
   <meta property="og:type" content="article">
   <meta property="og:title" content="ShopGenie-E Multi-Agent Shopping Assistant - Krishna Vaddi">
   <meta property="og:description" content="Intent analysis, live product retrieval, requirements-based ranking, and an interactive comparison dashboard.">
@@ -12,30 +12,37 @@
   <meta property="og:image" content="https://krishnasanjay21.github.io/assets/images/projects/shopgenie-interface.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://krishnasanjay21.github.io/projects/shopgenie.html">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230b0f17%22/><path d=%22M18 14v36M46 14 28 32l18 18%22 fill=%22none%22 stroke=%22%23f5a742%22 stroke-width=%226%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230a0a0c%22/><path d=%22M18 14v36M46 14 28 32l18 18%22 fill=%22none%22 stroke=%22%238fb0ff%22 stroke-width=%226%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
   <title>ShopGenie-E Multi-Agent Shopping Assistant - Krishna Vaddi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"ShopGenie-E","applicationCategory":"ShoppingApplication","operatingSystem":"Web","url":"https://shopgenie-38esar44rpqhmaz9r3it3b.streamlit.app/","codeRepository":"https://github.com/KrishnaSanjay21/shopgenie","author":{"@type":"Person","name":"Krishna Sanjay Vaddi"}}
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header" id="top"><div class="nav shell">
-    <a class="brand" href="../index.html" aria-label="Krishna Vaddi, portfolio home"><img src="../krishna_vaddi.webp" alt="" width="32" height="32"><span class="status-dot" aria-hidden="true"></span><span>Krishna Vaddi</span></a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav"><span class="sr-only">Open navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
-    <nav class="nav-links" id="siteNav" aria-label="Primary navigation"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../index.html#publications">Publications</a><a href="#contact">Contact</a></nav>
-    <div class="nav-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span aria-hidden="true">◐</span></button><a class="button button-small button-ghost" href="../assets/documents/Krishna_Sanjay_Vaddi_ML_Engineer_Resume.pdf" download>Résumé ↓</a><a class="button button-small button-ghost" href="mailto:krishnasanjayvaddi2@gmail.com">Let's talk</a></div>
-  </div></header>
+  <header class="site-header">
+    <div class="nav shell">
+      <a class="brand" href="../index.html" aria-label="Krishna Vaddi, portfolio home"><img src="../krishna_vaddi.webp" alt="" width="28" height="28"><span>Krishna Vaddi</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav"><span class="sr-only">Open navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      <nav class="nav-links" id="siteNav" aria-label="Primary navigation">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../assets/documents/Krishna_Sanjay_Vaddi_Data_ML_Resume.pdf">Résumé</a>
+        <a class="button button-primary button-small" href="../index.html#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
 
   <main class="case-main" id="main-content">
     <section class="case-hero shell">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Portfolio</a><span>/</span><a href="../index.html#projects">Projects</a><span>/</span><span>ShopGenie-E</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Portfolio</a><span>/</span><a href="../index.html#work">Projects</a><span>/</span><span>ShopGenie-E</span></nav>
       <div class="case-hero-grid">
         <div><p class="section-kicker">Multi-agent product · Decision support</p><h1>ShopGenie-E</h1><p class="case-deck">A LangGraph shopping workflow that turns intent, use case, and budget into live product research, a requirements-based Genie Score, and a structured comparison dashboard.</p></div>
-        <div class="case-actions"><a class="button button-primary" href="https://shopgenie-38esar44rpqhmaz9r3it3b.streamlit.app/" target="_blank" rel="noopener">Open live demo ↗</a><a class="button button-ghost" href="https://github.com/KrishnaSanjay21/shopgenie" target="_blank" rel="noopener">View source ↗</a></div>
+        <div class="case-actions"><a class="button button-primary" href="https://shopgenie-38esar44rpqhmaz9r3it3b.streamlit.app/" target="_blank" rel="noopener">Open live demo</a><a class="button button-ghost" href="https://github.com/KrishnaSanjay21/shopgenie" target="_blank" rel="noopener">View source</a></div>
       </div>
       <div class="case-stats" aria-label="Project evidence"><div><strong>5</strong><span>Workflow nodes from intent through evaluation</span></div><div><strong>0-10</strong><span>Requirements-based Genie Score</span></div><div><strong>Top 3</strong><span>Powerhouse, balanced, and budget options</span></div><div><strong>Live</strong><span>Tavily product and image retrieval</span></div></div>
     </section>
@@ -66,9 +73,11 @@
         <div class="case-sidebar-card"><h2>Core concerns</h2><div class="tag-list"><span>Intent routing</span><span>Multi-agent state</span><span>Structured output</span><span>Ranking</span></div></div>
       </aside>
     </div>
-    <nav class="case-nav shell" aria-label="Case study navigation"><a href="taxibot.html">← Previous: TaxiBot</a><a href="datalens.html">Next: DataLens →</a></nav>
+    <nav class="case-nav shell" aria-label="Case study navigation"><a href="taxibot.html">Previous: TaxiBot</a><a href="datalens.html">Next: DataLens</a></nav>
   </main>
-  <footer id="contact"><div class="shell footer-bottom"><p>© 2026 Krishna Sanjay Vaddi</p><a href="mailto:krishnasanjayvaddi2@gmail.com">Start a conversation ↗</a></div></footer>
+  <footer class="site-footer">
+    <div class="shell"><p>© 2026 Krishna Sanjay Vaddi</p><a href="mailto:krishnasanjayvaddi2@gmail.com">krishnasanjayvaddi2@gmail.com</a></div>
+  </footer>
   <script src="../assets/js/main.js"></script>
 </body>
 </html>

@@ -59,7 +59,7 @@ projects/
 - Visible focus styles and a skip link
 - Reduced-motion support
 - Accessible project-filter state
-- Persistent light/dark theme preference
+- Dark-only design on a single shared stylesheet (`assets/css/site.css`)
 - Semantic headings, landmarks, and descriptive external-link labels
 - Optimized image assets and code-native architecture diagrams
 
