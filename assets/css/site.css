@@ -204,17 +204,34 @@ ul, ol, dl, dd { margin: 0; padding: 0; }
 .index-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; margin: clamp(80px, 10vw, 120px) 0 18px; }
 .index-head h3 { font-size: var(--s-22); }
 .index-head p { color: var(--mute); font-size: var(--s-15); }
-.work-index { list-style: none; border-top: 1px solid var(--line); }
-.work-index li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3.2fr) 190px; gap: 8px 32px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--line); }
-.work-index h4 { font-size: var(--s-17); font-weight: 600; letter-spacing: -0.01em; }
-.work-index p { color: var(--mute); font-size: var(--s-15); }
-.work-index .links { display: flex; justify-content: flex-end; gap: 16px; font-size: var(--s-15); white-space: nowrap; }
-.work-index .links a { color: var(--mute); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: color 0.2s, text-decoration-color 0.2s; }
-.work-index .links a:hover { color: var(--text); text-decoration-color: var(--accent); }
-@media (max-width: 760px) {
-  .work-index li { grid-template-columns: 1fr; gap: 4px; }
-  .work-index .links { margin-top: 6px; justify-content: flex-start; }
+.card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 28px); }
+.card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.card-media { display: block; aspect-ratio: 16 / 9; background: #0e0e12; border-bottom: 1px solid var(--line); overflow: hidden; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; object-position: left top; transition: opacity 0.25s; }
+.card-media:hover img { opacity: 0.9; }
+.card-cover {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: clamp(18px, 3vw, 28px);
+  background-image:
+    radial-gradient(ellipse 70% 90% at 85% 10%, rgba(143, 176, 255, 0.12), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px;
 }
+.cover-label { position: absolute; top: clamp(18px, 3vw, 24px); left: clamp(18px, 3vw, 28px); font-size: var(--s-13); color: var(--faint); }
+.cover-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 0; }
+.cover-flow span { position: relative; padding: 9px 14px; font-size: var(--s-15); font-weight: 500; color: var(--text); background: rgba(10,10,12,0.75); border: 1px solid var(--line-strong); border-radius: 8px; white-space: nowrap; }
+.cover-flow span:not(:last-child) { margin-right: 22px; }
+.cover-flow span.eol { margin-right: 0; }
+.cover-flow span.eol::after { display: none; }
+.cover-flow span:not(:last-child)::after { content: ""; position: absolute; left: 100%; top: 50%; width: 22px; height: 1px; background: linear-gradient(90deg, var(--line-strong), var(--accent)); }
+.card-body { display: flex; flex-direction: column; flex: 1; padding: clamp(20px, 2.6vw, 28px); }
+.card-body .feature-kind { margin-bottom: 6px; font-size: var(--s-13); }
+.card-body h4 { font-size: var(--s-22); margin-bottom: 10px; }
+.card-desc { color: var(--mute); font-size: var(--s-15); margin-bottom: 20px; }
+.card .evidence { margin-top: auto; padding: 14px 0; margin-bottom: 14px; gap: 12px; }
+.card .evidence strong { font-size: var(--s-17); }
+.card .stack { margin-bottom: 14px; }
+@media (max-width: 760px) { .card-grid { grid-template-columns: 1fr; } }
 
 /* ============ Experience ============ */
 .exp-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: clamp(36px, 6vw, 80px); align-items: start; }
