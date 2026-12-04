@@ -65,6 +65,5 @@ projects/
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/krishna-sanjay-vaddi)
 - [GitHub](https://github.com/KrishnaSanjay21)
 - [Email](mailto:krishnasanjayvaddi2@gmail.com)

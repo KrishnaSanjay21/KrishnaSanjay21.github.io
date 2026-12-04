@@ -77,7 +77,7 @@ Featured work: 4 large project cards with clean images
 More work: one compact list of the remaining projects
 Experience timeline + education
 Skills (short) · Publications
-Contact: email, LinkedIn, GitHub, résumé
+Contact: email, GitHub, résumé
 footer
 ```
 
